@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MAYMONI | L'Or Numérique</title>
+    <style>
+        :root { --gold: #D4AF37; --deep-blue: #020617; --bg-card: #0f172a; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--deep-blue); color: #e2e8f0; font-family: 'Montserrat', sans-serif; overflow-x: hidden; }
+
+        /* Storytelling Container */
+        .slide { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 50px; text-align: center; border-bottom: 1px solid #1e293b; }
+        
+        /* Logo Vivant */
+        .logo-m { width: 120px; filter: drop-shadow(0 0 10px var(--gold)); }
+        .line { stroke: var(--gold); stroke-width: 4; fill: none; stroke-dasharray: 200; stroke-dashoffset: 200; animation: trace 4s linear infinite; }
+        @keyframes trace { to { stroke-dashoffset: 0; } }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 4em; color: var(--gold); margin: 20px 0; }
+        p { font-size: 1.2em; max-width: 600px; line-height: 1.8; }
+
+        /* Luxe & Tech Cards */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; width: 100%; max-width: 1000px; margin-top: 50px; }
+        .card { background: var(--bg-card); padding: 40px; border-radius: 20px; border: 1px solid var(--gold); transition: 0.4s; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(212,175,55,0.2); }
+
+        .btn-login { 
+            margin-top: 60px; padding: 20px 50px; background: linear-gradient(to right, var(--gold), #b8860b);
+            color: #000; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.2em;
+            transition: 0.3s; cursor: pointer; display: inline-block;
+        }
+        .btn-login:hover { transform: scale(1.1); box-shadow: 0 0 30px var(--gold); }
+    </style>
+</head>
+<body>
+
+    <section class="slide">
+        <svg class="logo-m" viewBox="0 0 100 100">
+            <path class="line" d="M10 90V10L50 50L90 10V90" />
+        </svg>
+        <h1>MAYMONI</h1>
+        <p>Le monde financier est instable. Le dollar perd sa valeur. Il est temps de revenir à la seule monnaie qui traverse les siècles.</p>
+    </section>
+
+    <section class="slide">
+        <h2>De l'Instabilité vers la Certitude</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Oracle GoldAPI</h3>
+                <p>Connexion en temps réel aux marchés mondiaux. Vos actifs sont mis à jour instantanément.</p>
+            </div>
+            <div class="card">
+                <h3>Or Numérique</h3>
+                <p>La fusion entre la tradition physique de l'or et la puissance du code informatique.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide">
+        <h2>Entrez dans la Sérénité</h2>
+        <p>Votre compte est protégé. Prêt à sécuriser votre avenir ?</p>
+        <a href="/login" class="btn-login">BIENTOT DISPONIBLE</a>
+    </section>
+
+</body>
+</html>
